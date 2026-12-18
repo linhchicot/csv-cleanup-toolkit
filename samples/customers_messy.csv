@@ -1,0 +1,7 @@
+customer_id,full_name,phone,city,signup_date,plan
+C01,  anna smith ,+1 555 010 2222,springfield,2026/11/02, PRO 
+C02,BEN CARTER,555-010-4444, Riverton ,02-11-2026,free
+C02,BEN CARTER,555-010-4444, Riverton ,02-11-2026,free
+C03,Chen Wei,+1 555 010 1111,lakeside,2026-11-05,pro
+C04,dina haddad,,Springfield,05/11/2026,FREE
+C05,  Erik Lund,+1 555 010 4567,fairview,2026-11-07,team

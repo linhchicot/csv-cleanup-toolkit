@@ -1,0 +1,6 @@
+customer_id,full_name,phone,city,signup_date,plan
+C01,Anna Smith,+15550102222,Springfield,2026-11-02,Pro
+C02,Ben Carter,5550104444,Riverton,2026-11-02,Free
+C03,Chen Wei,+15550101111,Lakeside,2026-11-05,Pro
+C04,Dina Haddad,,Springfield,2026-11-05,Free
+C05,Erik Lund,+15550104567,Fairview,2026-11-07,Team

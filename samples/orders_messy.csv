@@ -1,0 +1,11 @@
+order_id,customer,email,order_date,amount,status
+A1001,  Alex Nguyen ,ALEX@EXAMPLE.COM,2026/12/01,$120.50, paid 
+A1002,Marco Ruiz,marco@example.com,01-12-2026,89,PAID
+A1002,Marco Ruiz,marco@example.com,01-12-2026,89,PAID
+A1003,Aisha Khan,aisha@example.com,2026-12-02,"1,250.00",pending
+A1004,,no-name@example.com,2026-12-02,45.5,paid
+A1005,Tom Becker,tom@example,2026-12-03,not-a-number,paid
+A1006,  Yuki Sato,yuki@example.com,03/12/2026,$210, shipped
+A1007,Elena Petrova,elena@example.com,2026-12-04,75.25,cancelled
+A1008,Omar Haddad,omar@example.com,2026-12-04,$99.99,PAID
+A1009,Sofia Rossi,sofia@example.com,2026-12-05,150,pending
