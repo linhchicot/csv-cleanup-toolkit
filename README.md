@@ -108,3 +108,7 @@ MIT — see `LICENSE`. AI-assisted drafting, human-reviewed.
 
 ---
 More tools & bundles by Lính Chí Cốt: https://chicotlinh.gumroad.com/ · SiteWatch pilot: https://chicotlinh.gumroad.com/l/tntxy
+
+---
+
+🐱 **Cat Dev** by Lính Chí Cốt · [Store](https://chicotlinh.gumroad.com/) · [GitHub](https://github.com/linhchicot)
