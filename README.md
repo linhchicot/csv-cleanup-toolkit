@@ -105,3 +105,6 @@ development via the **Sponsor** button on GitHub (see
 ## License
 
 MIT — see `LICENSE`. AI-assisted drafting, human-reviewed.
+
+---
+More tools & bundles by Lính Chí Cốt: https://chicotlinh.gumroad.com/ · SiteWatch pilot: https://chicotlinh.gumroad.com/l/tntxy
